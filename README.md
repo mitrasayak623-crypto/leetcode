@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0141-linked-list-cycle) |
 | [0283-move-zeroes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0283-move-zeroes) |
 | [0977-squares-of-a-sorted-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -76,4 +77,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0509-fibonacci-number) |
+## Hash Table
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0141-linked-list-cycle) |
+## Linked List
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0141-linked-list-cycle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
