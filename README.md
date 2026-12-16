@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0067-add-binary) |
+| [0242-valid-anagram](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0242-valid-anagram) |
 ## Simulation
 |  |
 | ------- |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0147-insertion-sort-list](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0147-insertion-sort-list) |
+| [0242-valid-anagram](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0242-valid-anagram) |
 | [0912-sort-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Divide and Conquer
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0013-roman-to-integer) |
 | [0141-linked-list-cycle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0242-valid-anagram](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0242-valid-anagram) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Linked List
 |  |
