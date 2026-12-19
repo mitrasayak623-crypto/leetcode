@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0976-largest-perimeter-triangle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0912-sort-an-array) |
+| [0976-largest-perimeter-triangle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0912-sort-an-array) |
+| [0976-largest-perimeter-triangle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 ## Divide and Conquer
 |  |
@@ -161,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0011-container-with-most-water) |
+| [0976-largest-perimeter-triangle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 ## Number Theory
 |  |
 | ------- |
@@ -173,4 +177,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1652-defuse-the-bomb](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1652-defuse-the-bomb) |
+## Quicksort
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
