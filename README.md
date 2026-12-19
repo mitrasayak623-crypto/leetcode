@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0013-roman-to-integer) |
 | [0067-add-binary](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0070-climbing-stairs) |
+| [0204-count-primes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0258-add-digits) |
 | [0326-power-of-three](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0342-power-of-four) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0204-count-primes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0204-count-primes) |
 | [0283-move-zeroes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0258-add-digits) |
 ## Queue
 |  |
@@ -197,4 +200,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0042-trapping-rain-water) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
