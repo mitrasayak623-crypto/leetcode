@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0258-add-digits) |
+| [0867-transpose-matrix](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1929-concatenation-of-array) |
 ## Array
 |  |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0867-transpose-matrix](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0867-transpose-matrix) |
 | [0912-sort-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0912-sort-an-array) |
 | [0976-largest-perimeter-triangle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0867-transpose-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
