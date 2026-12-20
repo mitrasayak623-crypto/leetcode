@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0042-trapping-rain-water) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0204-count-primes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0204-count-primes) |
+| [0239-sliding-window-maximum](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0912-sort-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
@@ -187,10 +189,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0239-sliding-window-maximum) |
 | [1652-defuse-the-bomb](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1652-defuse-the-bomb) |
 ## Quicksort
 |  |
@@ -231,4 +235,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1572-matrix-diagonal-sum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
