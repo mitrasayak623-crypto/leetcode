@@ -30,12 +30,16 @@ class Solution {
             }
             cur = cur.next.next;
         }
-       cur = temp;
-       for(int i = 0;i<List.size();i++){
-        cur.val = List.get(i);
-        cur=cur.next;
+        cur = temp;
+        for(int i = 0;i<List.size();i++){
+            cur.val = List.get(i);
+            cur=cur.next;
+        }
+        return temp;
+       
+       
        }
-       return temp;
+       
+       
         
     }
-}
