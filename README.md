@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0709-to-lower-case](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0709-to-lower-case) |
+| [0844-backspace-string-compare](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1768-merge-strings-alternately](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1768-merge-strings-alternately) |
 | [2262-total-appeal-of-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2262-total-appeal-of-a-string) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1929-concatenation-of-array) |
 ## Array
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0283-move-zeroes) |
+| [0844-backspace-string-compare](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
@@ -233,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0042-trapping-rain-water) |
 | [0682-baseball-game](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
