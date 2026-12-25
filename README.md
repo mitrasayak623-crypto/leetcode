@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+| [0399-evaluate-division](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0399-evaluate-division) |
 | [0709-to-lower-case](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0709-to-lower-case) |
 | [0844-backspace-string-compare](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1021-remove-outermost-parentheses) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0283-move-zeroes) |
+| [0399-evaluate-division](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0399-evaluate-division) |
 | [0414-third-maximum-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0682-baseball-game) |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0399-evaluate-division](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0399-evaluate-division) |
 | [0672-bulb-switcher-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0814-binary-tree-pruning](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0814-binary-tree-pruning) |
 | [0841-keys-and-rooms](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0841-keys-and-rooms) |
@@ -330,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0399-evaluate-division](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0399-evaluate-division) |
 | [0672-bulb-switcher-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0841-keys-and-rooms](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0841-keys-and-rooms) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -353,6 +357,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0399-evaluate-division) |
 | [0841-keys-and-rooms](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0841-keys-and-rooms) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+## Union-Find
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0399-evaluate-division) |
+## Shortest Path
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0399-evaluate-division) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
