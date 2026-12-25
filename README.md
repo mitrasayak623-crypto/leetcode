@@ -269,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0042-trapping-rain-water) |
 | [0682-baseball-game](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0844-backspace-string-compare) |
+| [0901-online-stock-span](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0901-online-stock-span) |
 | [1021-remove-outermost-parentheses](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1544-make-the-string-great) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0042-trapping-rain-water) |
+| [0901-online-stock-span](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0901-online-stock-span) |
 ## Enumeration
 |  |
 | ------- |
@@ -365,10 +367,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0933-number-of-recent-calls) |
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0933-number-of-recent-calls) |
 ## Graph Theory
 |  |
