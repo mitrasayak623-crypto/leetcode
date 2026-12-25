@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1544-make-the-string-great](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1544-make-the-string-great) |
 | [1768-merge-strings-alternately](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1768-merge-strings-alternately) |
 | [2262-total-appeal-of-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2262-total-appeal-of-a-string) |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0239-sliding-window-maximum) |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1652-defuse-the-bomb](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1652-defuse-the-bomb) |
 ## Quicksort
 |  |
