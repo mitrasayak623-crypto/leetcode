@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0067-add-binary) |
 | [0191-number-of-1-bits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0191-number-of-1-bits) |
 | [0342-power-of-four](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Recursion
 |  |
@@ -287,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0814-binary-tree-pruning](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0814-binary-tree-pruning) |
 ## Binary Tree
 |  |
@@ -301,4 +304,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0020-valid-parentheses) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
