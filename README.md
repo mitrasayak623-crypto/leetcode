@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0814-binary-tree-pruning](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0814-binary-tree-pruning) |
 | [0872-leaf-similar-trees](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0872-leaf-similar-trees) |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -305,12 +306,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0814-binary-tree-pruning](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0814-binary-tree-pruning) |
 | [0872-leaf-similar-trees](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0872-leaf-similar-trees) |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0814-binary-tree-pruning](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0814-binary-tree-pruning) |
 | [0872-leaf-similar-trees](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0872-leaf-similar-trees) |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -326,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0672-bulb-switcher-ii) |
+| [1161-maximum-level-sum-of-a-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
 ## Euclidean Algorithm
 |  |
 | ------- |
