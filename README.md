@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0067-add-binary) |
 | [0191-number-of-1-bits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0191-number-of-1-bits) |
 | [0342-power-of-four](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0342-power-of-four) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Recursion
 |  |
 | ------- |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0867-transpose-matrix) |
 | [1929-concatenation-of-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1929-concatenation-of-array) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Array
 |  |
 | ------- |
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1652-defuse-the-bomb](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1652-defuse-the-bomb) |
 | [1929-concatenation-of-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1929-concatenation-of-array) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
