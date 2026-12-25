@@ -295,15 +295,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0814-binary-tree-pruning](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0814-binary-tree-pruning) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0814-binary-tree-pruning](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0814-binary-tree-pruning) |
 ## Binary Tree
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0814-binary-tree-pruning](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0814-binary-tree-pruning) |
 ## Prefix Sum
 |  |
@@ -318,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0672-bulb-switcher-ii) |
 ## Euclidean Algorithm
 |  |
