@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0844-backspace-string-compare) |
 | [0867-transpose-matrix](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0867-transpose-matrix) |
+| [1920-build-array-from-permutation](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1929-concatenation-of-array) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Array
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1572-matrix-diagonal-sum](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1572-matrix-diagonal-sum) |
 | [1652-defuse-the-bomb](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1652-defuse-the-bomb) |
+| [1920-build-array-from-permutation](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1929-concatenation-of-array) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
