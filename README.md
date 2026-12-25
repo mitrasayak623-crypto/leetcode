@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0067-add-binary) |
 | [0191-number-of-1-bits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0191-number-of-1-bits) |
+| [0338-counting-bits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0342-power-of-four) |
 | [0672-bulb-switcher-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0338-counting-bits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [2262-total-appeal-of-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2262-total-appeal-of-a-string) |
