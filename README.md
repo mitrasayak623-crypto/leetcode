@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [2235-add-two-integers](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2469-convert-the-temperature) |
 | [2769-find-the-maximum-achievable-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2769-find-the-maximum-achievable-number) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0746-min-cost-climbing-stairs) |
+| [1884-egg-drop-with-2-eggs-and-n-floors](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1884-egg-drop-with-2-eggs-and-n-floors) |
 | [2262-total-appeal-of-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2262-total-appeal-of-a-string) |
 ## Memoization
 |  |
