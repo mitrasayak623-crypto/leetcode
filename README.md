@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0342-power-of-four) |
 | [0672-bulb-switcher-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0672-bulb-switcher-ii) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Recursion
 |  |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1929-concatenation-of-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1929-concatenation-of-array) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## Two Pointers
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1512-number-of-good-pairs) |
 | [2262-total-appeal-of-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2262-total-appeal-of-a-string) |
+| [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
