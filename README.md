@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2469-convert-the-temperature) |
 | [2769-find-the-maximum-achievable-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2769-find-the-maximum-achievable-number) |
+| [3894-traffic-signal-color](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -80,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1929-concatenation-of-array) |
 | [2390-removing-stars-from-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
+| [3894-traffic-signal-color](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
