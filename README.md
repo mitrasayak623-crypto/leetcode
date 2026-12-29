@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1929-concatenation-of-array) |
 | [2390-removing-stars-from-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -211,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
