@@ -397,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0399-evaluate-division](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0399-evaluate-division) |
 | [0841-keys-and-rooms](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0841-keys-and-rooms) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+| [1791-find-center-of-star-graph](https://github.com/mitrasayak623-crypto/leetcode/tree/master/1791-find-center-of-star-graph) |
 ## Union-Find
 |  |
 | ------- |
