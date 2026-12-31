@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0283-move-zeroes) |
 | [0399-evaluate-division](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0399-evaluate-division) |
 | [0414-third-maximum-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0414-third-maximum-number) |
+| [0455-assign-cookies](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0682-baseball-game](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0724-find-pivot-index) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0283-move-zeroes) |
+| [0455-assign-cookies](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0455-assign-cookies) |
 | [0844-backspace-string-compare](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0242-valid-anagram) |
 | [0414-third-maximum-number](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0414-third-maximum-number) |
+| [0455-assign-cookies](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0912-sort-an-array) |
 | [0976-largest-perimeter-triangle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
@@ -252,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0011-container-with-most-water) |
+| [0455-assign-cookies](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0455-assign-cookies) |
 | [0976-largest-perimeter-triangle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mitrasayak623-crypto/leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Number Theory
@@ -274,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0455-assign-cookies) |
 | [0976-largest-perimeter-triangle](https://github.com/mitrasayak623-crypto/leetcode/tree/master/0976-largest-perimeter-triangle) |
 ## Polygons
 |  |
